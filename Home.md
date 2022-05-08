@@ -13,5 +13,7 @@ TVideo è aggiornato Settimanalmente con nuovi contenuti e notizie!
 Tutti possono partecipare al nostro progetto, per unirti apri un Commit oppure una Issue con la richiesta!
  
 ### 📒 Sommario
-* 
+* [Archivi Storici](https://github.com/Borededdy/TVideo/wiki/Archivi-Storici-Nel-TVideo)
+* [Guida all'Installazione](https://github.com/Borededdy/TVideo/wiki/Come-Installare-TVideo)
+* [Guida per gli Editor](https://github.com/Borededdy/TVideo/wiki/Come-Utilizzare-i-Teletext-editor)
 
