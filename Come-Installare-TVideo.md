@@ -15,7 +15,7 @@ Per poterlo utilizzare sarà necessario possedere:
 * Vbit2
 * Raspi-Teletext
 
-## 📦 Iniziamo L'Installazione
+##📦 Iniziamo L'Installazione
 
 Come Prima cosa, se ancora non avete installato Raspberry OS vi invitiamo ad installarlo
 tramite il sito web ufficiale oppure tramite l'app "Raspberry PI Imager" disponibile su
@@ -42,10 +42,12 @@ Se non avete il comando `curl` attivo dovrete scaricarlo, utilizzando:
 
 `sudo apt install curl`
 
-## Impostazione del Servizio
+##Impostazione del Servizio
 
 Una volta installato Vbit2 vi apparirà nel terminale un piccolo menu con una sola opzione,
 ovvero "Install Service", selezionatela e premete OK
+
+![vbit-config1](https://user-images.githubusercontent.com/83037613/167302788-dfc8d05d-be4b-4aa9-bb7f-e83856ab559c.png)
 
 Una volta selezionata vi troverete davanti ad un secondo menu con Varie opzioni, selezionate
 "Custom".
@@ -62,5 +64,13 @@ Tornate al menu principale e cliccate "Start Vbit2".
 Adesso nel menu principale recatevi su "Options" e cliccate OK, Adesso selezionate entrambe le caselle, in
 modo da avere sempre aggiornato automaticamente il TVideo e di avviare Vbit2 ad ogni accensione del Raspi.
 
+![vbit-config4](https://user-images.githubusercontent.com/83037613/167302799-ca8dccef-fd24-4117-a976-668db47fa4fb.png)
+
 Ora non vi resta che premere il pulsante del teletext sul vostro Telecomando per visualizzare il TVideo, Buona Visione!
+
+###Immagini Illustrative
+
+![cavo-audiovideo-3-x-rca,-2m-700x700](https://user-images.githubusercontent.com/83037613/167302677-3a482459-b6b8-4de3-9935-edff5927224c.png)
+Cavo RCA
+
 
